@@ -1,0 +1,23 @@
+<html>
+<head>
+    <link rel="stylesheet" href="https://pyscript.net/latest/pyscript.css" />
+    <script defer src="https://pyscript.net/latest/pyscript.js"></script>
+</head>
+<body>
+    <h1>عداد التسبيح</h1>
+    <h2 id="count">0</h2>
+    <button id="btn">تسبيح</button>
+
+    <py-script>
+count = 0
+from js import document
+
+def increase(ev):
+    global count
+    count += 1
+    document.getElementById("count").innerHTML = str(count)
+
+document.getElementById("btn").addEventListener("click", increase)
+    </py-script>
+</body>
+</html>
